@@ -14,7 +14,7 @@ VALID_TAG_VALUES = {
         "HMCTS",
         "HMPPS",
         "HQ",
-        "Justice AI Unit"
+        "Justice AI Unit",
         "LAA",
         "OPG",
         "OCTO",
